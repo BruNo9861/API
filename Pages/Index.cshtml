@@ -1,13 +1,12 @@
 ﻿@page
 @model IndexModel
-@{
-    ViewData["Title"] = "Página Inicial";
-}
 
-<div class="text-center">
-    <h1 class="display-4">@Model.MensagemBoasVindas</h1>
-    <p>Está página está sendo renderzada peli servidor</p>
-    <div id="info-servidor">
-        <p><strong>Data e hora do servidor:</strong> @Model.DataHoraServidor</p>
+<h2>Posts da API</h2>
+
+@if (Model.Post != null)
+{
+    <div style="border:1px solid #ccc; margin:8px; padding:8px">
+        <strong>#@Model.Post.mal_id — @Model.Post.title</strong>
+        <p>@Model.Post.url</p>
     </div>
-</div>
+}
