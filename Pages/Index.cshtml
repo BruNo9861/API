@@ -1,0 +1,13 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Página Inicial";
+}
+
+<div class="text-center">
+    <h1 class="display-4">@Model.MensagemBoasVindas</h1>
+    <p>Está página está sendo renderzada peli servidor</p>
+    <div id="info-servidor">
+        <p><strong>Data e hora do servidor:</strong> @Model.DataHoraServidor</p>
+    </div>
+</div>
