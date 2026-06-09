@@ -61,8 +61,4 @@ Acesse no navegador: `https://localhost:5001`
 - Como estruturar uma aplicação com Razor Pages
 - Boas práticas com `.gitignore` para não subir `bin/` e `obj/` ao repositório
 
----
 
-## 📄 Licença
-
-Projeto de uso educacional, sem licença definida.
