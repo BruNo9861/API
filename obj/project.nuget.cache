@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "jpc4W8G7XGA=",
+  "dgSpecHash": "RrL11ZwVzRg=",
   "success": true,
   "projectFilePath": "/home/bruno/Documentos/c#/alura/API/API.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/home/bruno/.nuget/packages/jikandotnet/2.10.4/jikandotnet.2.10.4.nupkg.sha512"
+  ],
   "logs": []
 }

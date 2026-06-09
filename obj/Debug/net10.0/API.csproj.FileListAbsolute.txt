@@ -96,3 +96,6 @@
 /home/bruno/Documentos/c#/alura/API/obj/Debug/net10.0/swae.build.ex.cache
 /home/bruno/Documentos/c#/alura/API/obj/Debug/net10.0/compressed/hs54gmjfz6-{0}-uk11e78foh-uk11e78foh.gz
 /home/bruno/Documentos/c#/alura/API/obj/Debug/net10.0/API.sourcelink.json
+/home/bruno/Documentos/c#/alura/API/bin/Debug/net10.0/JikanDotNet.dll
+/home/bruno/Documentos/c#/alura/API/obj/Debug/net10.0/API.csproj.AssemblyReference.cache
+/home/bruno/Documentos/c#/alura/API/obj/Debug/net10.0/API.csproj.Up2Date

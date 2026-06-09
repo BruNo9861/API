@@ -6,4 +6,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+x'  <ItemGroup>
+    <PackageReference Include="JikanDotNet" Version="2.10.4" />
+  </ItemGroup>
+
 </Project>
